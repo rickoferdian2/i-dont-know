@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "domainmod",
+  "version": "${version}",
+  "name": "DomainMod (JJK Expansion)",
+  "description": "Domain Expansion (Malevolent Shrine, Unlimited Void, Chimera Shadow Garden), Domain Clash, Block Rollback, Boss Mahoraga + Roda Dharma 8 Sudut & Animasi Muncul, Fuga (Open), serta Skill Megumi Mahoraga 1/4 Kekuatan.",
+  "authors": [
+    "Derick"
+  ],
+  "license": "MIT",
+  "icon": "assets/domainmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.domainmod.DomainMod"
+    ],
+    "client": [
+      "com.example.domainmod.client.DomainModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

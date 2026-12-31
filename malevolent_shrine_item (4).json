@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "domainmod:item/malevolent_shrine_item"
+  }
+}
